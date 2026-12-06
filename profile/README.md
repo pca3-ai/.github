@@ -11,7 +11,7 @@
 
 **让性能成为本能，让设计顺应架构，让系统契合智能。**
 
-[Website](https://pca3.ai/) · [The AI Forge](https://pca3press.com/) · [Manifesto](https://github.com/pca3ai/q36-353/blob/main/PCA3_MANIFESTO.md)
+[Website](https://pca3.ai/) · [The AI Forge](https://pca3press.com/) · [Manifesto](https://github.com/pca3-ai/q36-353/blob/main/PCA3_MANIFESTO.md)
 
 </div>
 
@@ -29,17 +29,17 @@ PCA³ is an engineering philosophy for humans and AI agents building intelligent
 
 ## Selected projects
 
-### [q36-353](https://github.com/pca3ai/q36-353)
+### [q36-353](https://github.com/pca3-ai/q36-353)
 
 **Systems**
 
-An educational reference implementation of local Qwen3.6 inference on Apple Silicon. In the published M4 pilot, a bounded expert cache let the engine run a 20.4 GB model on a Mac mini with 16 GiB of unified memory. [M4 benchmark and reproduction steps](https://github.com/pca3ai/q36-353/blob/main/benchmarks/m4/README.md)
+An educational reference implementation of local Qwen3.6 inference on Apple Silicon. In the published M4 pilot, a bounded expert cache let the engine run a 20.4 GB model on a Mac mini with 16 GiB of unified memory. [M4 benchmark and reproduction steps](https://github.com/pca3-ai/q36-353/blob/main/benchmarks/m4/README.md)
 
-### [PCA³-CPB100](https://github.com/pca3ai/pca3-cpb100)
+### [PCA³-CPB100](https://github.com/pca3-ai/pca3-cpb100)
 
 **Evaluation**
 
-A coding benchmark for locally runnable models. Executable tests check whether generated patches solve the task, preserve existing behavior, and respect resource and representation constraints. The research preview reports strict and format-corrected Pass@1 alongside token efficiency. [Published results](https://github.com/pca3ai/pca3-cpb100/blob/main/RESULTS.md)
+A coding benchmark for locally runnable models. Executable tests check whether generated patches solve the task, preserve existing behavior, and respect resource and representation constraints. The research preview reports strict and format-corrected Pass@1 alongside token efficiency. [Published results](https://github.com/pca3-ai/pca3-cpb100/blob/main/RESULTS.md)
 
 ## Knowledge and ideas
 
